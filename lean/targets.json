@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-220445-8A6A-JainOddAbsoluteCosinePowerMultiplicity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "With these definitions, does every eigenvalue $\\lambda$ of $A(r)$ satisfying $\\lambda\\ne 0$ and $\\lambda\\ne\\lambda_{\\max}(A(r))$ have algebraic multiplicity exactly two?",
+          "title": "Jain’s multiplicity conjecture for odd absolute-cosine Hadamard powers",
+          "value": "Determines the exact multiplicity of the nonzero eigenvalues below the largest eigenvalue for this family of odd real symmetric circulants."
+        },
+        "zh": {
+          "statement": "在上述条件下，$A(r)$ 的每个满足 $\\lambda\\ne 0$ 且 $\\lambda\\ne\\lambda_{\\max}(A(r))$ 的特征值 $\\lambda$，其代数重数是否恰为二？",
+          "title": "Jain 关于奇阶绝对余弦矩阵逐项幂的重数猜想",
+          "value": "确定这族奇阶实对称循环矩阵中低于最大特征值的非零特征值的精确代数重数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Tanvi Jain"
+        ],
+        "locator": "Tanvi Jain, Hadamard powers of some positive matrices, Linear Algebra and its Applications, volume 528 (2017), pages 147–158. Final unnumbered paragraph of Section Three, immediately after the proof of Theorem Three dot Three. Location recorded in the journal excerpt maintained by the Trureturing Library.",
+        "path": "README.md",
+        "prior_credit": "Tanvi Jain proposed the conjecture in the journal article. The Trureturing Lean development proves the claim for every nonnegative real exponent and therefore covers every positive real exponent.",
+        "revision": "1de430c90643d2beaf757e2795b3625ddbee17d9",
+        "sha256": "e865eb8bd8e02d83fb955279758d51a9e051850fc18aefef004539bac15118a0"
+      },
+      "state": "preparing",
+      "target_digest": "f54384b41cc8e5abdfb9a79bf21336cc4f2be6e948264968c69846f0b5cd6f5e"
+    }
+  }
 }
